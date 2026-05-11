@@ -1,0 +1,10 @@
+services:
+  mag-16-h5:
+    image: nginx:1.27-alpine
+    container_name: mag-16-h5
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    volumes:
+      - ./dist:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro

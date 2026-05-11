@@ -1,24 +1,35 @@
-# mati-horse
+# MAG-16 马格测试
 
-## Project setup
-```
+一个纯前端移动端 H5 趣味人格测试项目，使用 Vue3 + Vite + Composition API 开发。题目、结果映射和计算逻辑全部在前端完成，不依赖后端接口。
+
+## 本地运行
+
+```bash
 npm install
+npm run dev
 ```
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+## 生产构建
 
-### Compiles and minifies for production
-```
+```bash
 npm run build
 ```
 
-### Lints and fixes files
-```
-npm run lint
-```
+## 目录结构
 
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+```text
+src/
+  main.js
+  App.vue
+  router/index.js
+  data/questions.js
+  data/results.js
+  utils/calculateResult.js
+  views/Home.vue
+  views/Test.vue
+  views/Loading.vue
+  views/Result.vue
+  components/ProgressBar.vue
+  components/ResultCard.vue
+  assets/styles/global.css
+```
